@@ -1,0 +1,35 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "🚀 Launch DataCorp Platform",
+            "type": "node",
+            "request": "launch",
+            "program": "${workspaceFolder}/server.js",
+            "env": {
+                "NODE_ENV": "development",
+                "PORT": "3000"
+            },
+            "console": "integratedTerminal",
+            "restart": true,
+            "runtimeArgs": ["--inspect"],
+            "skipFiles": [
+                "<node_internals>/**"
+            ]
+        },
+        {
+            "name": "🔧 Debug MapReduce",
+            "type": "node",
+            "request": "launch",
+            "program": "${workspaceFolder}/mapreduce-customer-trends.js",
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "☁️ Debug Cloud Demo",
+            "type": "node",
+            "request": "launch",
+            "program": "${workspaceFolder}/cloud-integration-demo.js",
+            "console": "integratedTerminal"
+        }
+    ]
+}

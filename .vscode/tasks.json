@@ -1,0 +1,76 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "🚀 Iniciar DataCorp Platform",
+			"type": "shell",
+			"command": "node",
+			"args": [
+				"server.js"
+			],
+			"group": {
+				"kind": "build",
+				"isDefault": true
+			},
+			"presentation": {
+				"echo": true,
+				"reveal": "always",
+				"focus": false,
+				"panel": "new",
+				"showReuseMessage": false,
+				"clear": true
+			},
+			"runOptions": {
+				"runOn": "default"
+			},
+			"problemMatcher": [],
+			"detail": "Inicia el servidor DataCorp Big Data Platform en el puerto 3000",
+			"isBackground": true
+		},
+		{
+			"label": "📊 Deploy DataCorp Platform",
+			"type": "shell",
+			"command": "echo",
+			"args": [
+				"🚀 DataCorp Platform deployed! Access via VS Code ports or localhost:3000"
+			],
+			"dependsOn": "🚀 Iniciar DataCorp Platform",
+			"group": "build",
+			"presentation": {
+				"echo": true,
+				"reveal": "always",
+				"focus": false,
+				"panel": "shared",
+				"showReuseMessage": false
+			},
+			"detail": "Deploy completo de la plataforma DataCorp"
+		},
+		{
+			"label": "🧹 Limpiar y Reiniciar",
+			"type": "shell",
+			"command": "pkill",
+			"args": [
+				"-f",
+				"node server.js",
+				"||",
+				"true"
+			],
+			"group": "build",
+			"presentation": {
+				"echo": true,
+				"reveal": "always",
+				"focus": false,
+				"panel": "shared"
+			},
+			"detail": "Detiene procesos existentes y limpia el entorno"
+		},
+		{
+			"label": "🚀 Deploy DataCorp Platform - Final",
+			"type": "shell",
+			"command": "node server.js",
+			"isBackground": true,
+			"problemMatcher": [],
+			"group": "build"
+		}
+	]
+}

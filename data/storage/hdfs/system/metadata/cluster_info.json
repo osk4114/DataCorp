@@ -1,0 +1,12 @@
+{
+  "clusterId": "datacorp-hdfs-cluster",
+  "namenode": "localhost:9000",
+  "datanodes": [
+    "localhost:50010",
+    "localhost:50011",
+    "localhost:50012"
+  ],
+  "replicationFactor": 3,
+  "blockSize": 67108864,
+  "initialized": "2025-08-17T17:19:27.361Z"
+}

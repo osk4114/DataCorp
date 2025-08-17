@@ -1,0 +1,48 @@
+{
+  "timestamp": "2025-08-16T16:51:50.751Z",
+  "totalDatasets": 4,
+  "successfulDatasets": 4,
+  "totalRecords": 20000,
+  "datasets": [
+    {
+      "name": "social_media_sample",
+      "source": "socialMedia",
+      "batchSize": 5000,
+      "description": "Social media posts with sentiment analysis",
+      "recordCount": 5000,
+      "outputFile": "/home/summer4115/Desktop/DATACORP/data/raw/socialMedia_1755363110019.json",
+      "duration": 201,
+      "generationTime": 202
+    },
+    {
+      "name": "ecommerce_transactions",
+      "source": "ecommerce",
+      "batchSize": 3000,
+      "description": "E-commerce transaction records",
+      "recordCount": 3000,
+      "outputFile": "/home/summer4115/Desktop/DATACORP/data/raw/ecommerce_1755363110221.json",
+      "duration": 129,
+      "generationTime": 129
+    },
+    {
+      "name": "iot_sensor_data",
+      "source": "iot",
+      "batchSize": 10000,
+      "description": "IoT sensor readings from various locations",
+      "recordCount": 10000,
+      "outputFile": "/home/summer4115/Desktop/DATACORP/data/raw/iot_1755363110351.json",
+      "duration": 315,
+      "generationTime": 315
+    },
+    {
+      "name": "customer_profiles",
+      "source": "customers",
+      "batchSize": 2000,
+      "description": "Customer profile and preference data",
+      "recordCount": 2000,
+      "outputFile": "/home/summer4115/Desktop/DATACORP/data/raw/customers_1755363110669.json",
+      "duration": 81,
+      "generationTime": 81
+    }
+  ]
+}
